@@ -31,6 +31,8 @@ export const DIFFICULTY_COLORS = {
   medium: '#F59E0B',
   zor: '#EF4444',
   hard: '#EF4444',
+  'çok zor': '#E11D48',
+  'cok zor': '#E11D48',
 };
 
 export const SPACING = {
